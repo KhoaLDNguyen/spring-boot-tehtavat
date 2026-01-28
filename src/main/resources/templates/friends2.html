@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>My friends</title>
+</head>
+<body>
+
+<h2>My friends</h2>
+
+<p><b>Name</b></p>
+
+<div th:each="f : ${friends}">
+  <span th:text="${f.firstName}"></span>
+  <span th:text="${f.lastName}"></span>
+  <br>
+</div>
+
+<h2>Add new friend to list</h2>
+
+<form th:action="@{/friends2}" th:object="${friend}" method="post">
+  First name:
+  <input type="text" th:field="*{firstName}" />
+
+  Last name:
+  <input type="text" th:field="*{lastName}" />
+
+  <button type="submit">Add Friend</button>
+</form>
+
+</body>
+</html>

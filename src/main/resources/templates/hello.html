@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello</title>
+</head>
+<body>
+
+<div th:if="${age} &gt; 18">
+    <p th:text="'Welcome ' + ${name} + '!'"></p>
+</div>
+
+<div th:if="${age} &lt; 19">
+    <p>You are too young!</p>
+</div>
+
+</body>
+</html>

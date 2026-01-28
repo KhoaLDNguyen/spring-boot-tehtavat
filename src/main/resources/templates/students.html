@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Opiskelijat</title>
+</head>
+<body>
+
+<h2>Welcome to the Haaga-Helia!</h2>
+
+<div th:each="s : ${students}">
+    <span th:text="${s.firstName}"></span>
+    <span th:text="${s.lastName}"></span>
+    <br>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>My friends</title>
+</head>
+<body>
+
+<h2>My friends</h2>
+
+<p><b>Name</b></p>
+
+<div th:each="f : ${friends}">
+  <span th:text="${f.firstName}"></span>
+  <span th:text="${f.lastName}"></span>
+  <br>
+</div>
+
+<!-- ohjeen mukainen linkki -->
+<p><a th:href="@{/add}">Add friend</a></p>
+
+</body>
+</html>
